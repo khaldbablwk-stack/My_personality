@@ -1,0 +1,573 @@
+/* ============================================
+   MYSTERY PERSONA - RESPONSIVE DESIGN
+   ============================================ */
+
+/* Large Desktop (1440px+) */
+@media (min-width: 1440px) {
+    :root {
+        --container-max: 1400px;
+        --section-padding: 140px;
+    }
+
+    .hero-title {
+        font-size: 5.5rem;
+    }
+
+    .hero-image-wrapper {
+        width: 350px;
+        height: 350px;
+    }
+
+    .section-title {
+        font-size: 3.5rem;
+    }
+
+    .hobbies-grid {
+        grid-template-columns: repeat(4, 1fr);
+        max-width: 1200px;
+    }
+
+    .likes-grid,
+    .dislikes-grid {
+        grid-template-columns: repeat(6, 1fr);
+    }
+
+    .food-grid {
+        max-width: 1100px;
+    }
+}
+
+/* Desktop (1024px - 1439px) */
+@media (max-width: 1439px) and (min-width: 1024px) {
+    :root {
+        --section-padding: 100px;
+    }
+
+    .hero-title {
+        font-size: 4rem;
+    }
+
+    .hero-image-wrapper {
+        width: 280px;
+        height: 280px;
+    }
+
+    .section-title {
+        font-size: 2.75rem;
+    }
+
+    .hobbies-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .likes-grid,
+    .dislikes-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+/* Tablet (768px - 1023px) */
+@media (max-width: 1023px) {
+    :root {
+        --section-padding: 80px;
+    }
+
+    body {
+        cursor: auto;
+    }
+
+    .custom-cursor,
+    .cursor-dot {
+        display: none !important;
+    }
+
+    .navbar {
+        height: 70px;
+    }
+
+    .nav-links {
+        display: none;
+    }
+
+    .mobile-menu-btn {
+        display: flex;
+    }
+
+    .hero {
+        padding: 100px 24px 60px;
+    }
+
+    .hero-title {
+        font-size: 3rem;
+    }
+
+    .hero-image-wrapper {
+        width: 240px;
+        height: 240px;
+    }
+
+    .hero-subtitle {
+        font-size: 1.1rem;
+    }
+
+    .container {
+        padding: 0 24px;
+    }
+
+    .section-header {
+        margin-bottom: 56px;
+    }
+
+    .section-title {
+        font-size: 2.25rem;
+    }
+
+    .about-card {
+        padding: 40px;
+    }
+
+    .about-paragraph {
+        font-size: 1.1rem;
+    }
+
+    .hobbies-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+
+    .hobby-card {
+        padding: 32px;
+    }
+
+    .hobby-icon {
+        width: 64px;
+        height: 64px;
+    }
+
+    .hobby-title {
+        font-size: 1.2rem;
+    }
+
+    .likes-grid,
+    .dislikes-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 16px;
+    }
+
+    .like-card,
+    .dislike-card {
+        padding: 28px 16px;
+    }
+
+    .phobias-grid {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+
+    .phobia-card {
+        padding: 40px;
+    }
+
+    .food-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 20px;
+    }
+
+    .food-card {
+        padding: 36px 20px;
+    }
+
+    .food-emoji {
+        font-size: 3.5rem;
+    }
+
+    .social-links {
+        gap: 32px;
+    }
+
+    .social-link {
+        min-width: 160px;
+        padding: 32px 36px;
+    }
+
+    .scroll-top-btn {
+        width: 50px;
+        height: 50px;
+        bottom: 24px;
+        right: 24px;
+    }
+}
+
+/* Mobile (up to 767px) */
+@media (max-width: 767px) {
+    :root {
+        --section-padding: 60px;
+    }
+
+    .navbar {
+        height: 60px;
+    }
+
+    .nav-container {
+        padding: 0 20px;
+    }
+
+    .logo {
+        width: 40px;
+        height: 40px;
+    }
+
+    .hero {
+        padding: 80px 20px 40px;
+        min-height: auto;
+        padding-bottom: 100px;
+    }
+
+    .hero-content {
+        gap: 36px;
+    }
+
+    .hero-title {
+        font-size: 2.25rem;
+    }
+
+    .hero-image-wrapper {
+        width: 200px;
+        height: 200px;
+    }
+
+    .hero-subtitle {
+        font-size: 1rem;
+        letter-spacing: 1px;
+    }
+
+    .scroll-indicator {
+        bottom: 30px;
+    }
+
+    .container {
+        padding: 0 20px;
+    }
+
+    .section-header {
+        margin-bottom: 40px;
+    }
+
+    .section-tag {
+        font-size: 0.8rem;
+        padding: 6px 16px;
+    }
+
+    .section-title {
+        font-size: 1.875rem;
+    }
+
+    .title-underline {
+        width: 60px;
+    }
+
+    .about-card {
+        padding: 28px;
+    }
+
+    .about-paragraph {
+        font-size: 1rem;
+        line-height: 1.8;
+        margin-bottom: 20px;
+    }
+
+    .floating-shape {
+        display: none;
+    }
+
+    .hobbies-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .hobby-card {
+        padding: 28px;
+    }
+
+    .hobby-icon {
+        width: 56px;
+        height: 56px;
+        margin-bottom: 16px;
+    }
+
+    .hobby-icon i {
+        width: 28px;
+        height: 28px;
+    }
+
+    .hobby-title {
+        font-size: 1.15rem;
+    }
+
+    .hobby-description {
+        max-height: none;
+        opacity: 1;
+    }
+
+    .hobby-description p {
+        font-size: 0.9rem;
+        padding-top: 12px;
+    }
+
+    .likes-grid,
+    .dislikes-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+
+    .like-card,
+    .dislike-card {
+        padding: 24px 12px;
+    }
+
+    .like-icon,
+    .dislike-icon {
+        width: 44px;
+        height: 44px;
+        margin-bottom: 12px;
+    }
+
+    .like-icon i,
+    .dislike-icon i {
+        width: 20px;
+        height: 20px;
+    }
+
+    .like-text,
+    .dislike-text {
+        font-size: 0.875rem;
+    }
+
+    .phobia-card {
+        padding: 32px 24px;
+    }
+
+    .phobia-icon {
+        width: 52px;
+        height: 52px;
+        margin-bottom: 16px;
+    }
+
+    .phobia-icon i {
+        width: 24px;
+        height: 24px;
+    }
+
+    .phobia-title {
+        font-size: 1.15rem;
+    }
+
+    .phobia-description {
+        font-size: 0.9rem;
+    }
+
+    .food-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+        max-width: 320px;
+        margin: 0 auto;
+    }
+
+    .food-card {
+        padding: 32px;
+    }
+
+    .food-emoji {
+        font-size: 3rem;
+    }
+
+    .food-name {
+        font-size: 1.3rem;
+    }
+
+    .connect-text {
+        font-size: 1.05rem;
+        margin-bottom: 32px;
+    }
+
+    .social-links {
+        flex-direction: column;
+        align-items: center;
+        gap: 16px;
+    }
+
+    .social-link {
+        flex-direction: row;
+        min-width: 240px;
+        padding: 20px 28px;
+        gap: 16px;
+        justify-content: flex-start;
+    }
+
+    .social-icon {
+        width: 52px;
+        height: 52px;
+    }
+
+    .social-icon svg {
+        width: 24px;
+        height: 24px;
+    }
+
+    .footer {
+        padding: 32px 0;
+    }
+
+    .scroll-top-btn {
+        width: 44px;
+        height: 44px;
+        bottom: 20px;
+        right: 20px;
+    }
+
+    .scroll-top-btn i {
+        width: 20px;
+        height: 20px;
+    }
+}
+
+/* Small Mobile (up to 375px) */
+@media (max-width: 375px) {
+    .hero-title {
+        font-size: 1.875rem;
+    }
+
+    .hero-image-wrapper {
+        width: 160px;
+        height: 160px;
+    }
+
+    .section-title {
+        font-size: 1.625rem;
+    }
+
+    .likes-grid,
+    .dislikes-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .like-card,
+    .dislike-card {
+        padding: 20px;
+    }
+
+    .hobby-card {
+        padding: 24px;
+    }
+
+    .about-card {
+        padding: 24px;
+    }
+
+    .about-paragraph {
+        font-size: 0.9rem;
+    }
+
+    .social-link {
+        min-width: 200px;
+    }
+}
+
+/* Touch Device Optimizations */
+@media (pointer: coarse) {
+    .custom-cursor,
+    .cursor-dot {
+        display: none !important;
+    }
+
+    .hobby-description {
+        max-height: none;
+        opacity: 1;
+    }
+
+    .glass-card:hover {
+        transform: none;
+    }
+
+    .like-card:hover,
+    .dislike-card:hover,
+    .food-card:hover {
+        transform: none;
+    }
+
+    .social-link:hover {
+        transform: none;
+    }
+
+    .phobia-card:hover {
+        transform: none;
+    }
+}
+
+/* High Contrast Mode */
+@media (prefers-contrast: high) {
+    :root {
+        --glass-bg: rgba(15, 15, 20, 0.9);
+        --glass-border: rgba(255, 255, 255, 0.2);
+        --text-secondary: rgba(255, 255, 255, 0.9);
+        --text-tertiary: rgba(255, 255, 255, 0.7);
+    }
+}
+
+/* Landscape Mode on Mobile */
+@media (max-height: 500px) and (orientation: landscape) {
+    .hero {
+        min-height: auto;
+        padding: 80px 20px 60px;
+    }
+
+    .hero-image-wrapper {
+        width: 140px;
+        height: 140px;
+    }
+
+    .hero-title {
+        font-size: 2rem;
+    }
+
+    .scroll-indicator {
+        display: none;
+    }
+}
+
+/* Print Styles */
+@media print {
+    .animated-bg,
+    .custom-cursor,
+    .cursor-dot,
+    .scroll-indicator,
+    .scroll-top-btn,
+    .navbar,
+    .mobile-menu-btn {
+        display: none !important;
+    }
+
+    body {
+        background: white;
+        color: black;
+        cursor: auto;
+    }
+
+    .section {
+        padding: 40px 0;
+        page-break-inside: avoid;
+    }
+
+    .glass-card {
+        background: white;
+        border: 1px solid #ccc;
+        box-shadow: none;
+    }
+
+    .hero-title,
+    .section-title {
+        background: none;
+        -webkit-text-fill-color: black;
+        color: black;
+    }
+}

@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>شخصية غامضة | Mystery Persona</title>
+    
+    <!-- Google Fonts - Tajawal -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="animations.css">
+    <link rel="stylesheet" href="responsive.css">
+</head>
+<body>
+    <!-- Custom Cursor (Desktop Only) -->
+    <div class="custom-cursor" id="cursor"></div>
+    <div class="cursor-dot" id="cursorDot"></div>
+    
+    <!-- Animated Background -->
+    <div class="animated-bg">
+        <div class="gradient-orb orb-1"></div>
+        <div class="gradient-orb orb-2"></div>
+        <div class="gradient-orb orb-3"></div>
+        <div class="particles" id="particles"></div>
+    </div>
+    
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="logo">
+                <img src="https://scontent.fnkc1-1.fna.fbcdn.net/v/t39.30808-1/634405600_122105683491252998_5756182085903984321_n.jpg?stp=c0.135.1080.1080a_dst-jpg_s200x200_tt6&_nc_cat=105&ccb=1-7&_nc_sid=1d2534&_nc_eui2=AeGZzYvoF5VKtGePED-s2yN-PwrWeKkmPSI_CtZ4qSY9Im5iaBDUaMZYGnhLjabOtJVlGLPhB87OXucRBh4RI9xz&_nc_ohc=fy0_c1aWyBgQ7kNvwFZa5Mj&_nc_oc=AdkZnpF_SDAM8-bikBuEbqI90FngyTrEADSRjVaegIuhnvpbnqDp7a4T8d3Bt9XfEHA&_nc_zt=24&_nc_ht=scontent.fnkc1-1.fna&_nc_gid=psBfZDzFmW3EBXwxDk1NRw&oh=00_Afs3kEyhD2yTqzDQi1ENCZiM0Z0D-5sri-Sc_Zvry_LU-g&oe=6995B595" alt="Logo">
+            </a>
+            
+            <!-- Desktop Navigation -->
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#about" class="nav-link" data-section="about">
+                    <i data-lucide="user"></i>
+                    <span>نبذة</span>
+                </a></li>
+                <li><a href="#hobbies" class="nav-link" data-section="hobbies">
+                    <i data-lucide="heart"></i>
+                    <span>الهوايات</span>
+                </a></li>
+                <li><a href="#likes" class="nav-link" data-section="likes">
+                    <i data-lucide="thumbs-up"></i>
+                    <span>المفضلات</span>
+                </a></li>
+                <li><a href="#dislikes" class="nav-link" data-section="dislikes">
+                    <i data-lucide="thumbs-down"></i>
+                    <span>المكروهات</span>
+                </a></li>
+                <li><a href="#phobias" class="nav-link" data-section="phobias">
+                    <i data-lucide="alert-triangle"></i>
+                    <span>الفوبيا</span>
+                </a></li>
+                <li><a href="#food" class="nav-link" data-section="food">
+                    <i data-lucide="utensils"></i>
+                    <span>الطعام</span>
+                </a></li>
+                <li><a href="#connect" class="nav-link" data-section="connect">
+                    <i data-lucide="link"></i>
+                    <span>تواصل</span>
+                </a></li>
+            </ul>
+            
+            <!-- Mobile Menu Button -->
+            <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle Menu">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
+        </div>
+        
+        <!-- Mobile Menu Panel -->
+        <div class="mobile-menu" id="mobileMenu">
+            <ul class="mobile-nav-links">
+                <li><a href="#about" class="mobile-nav-link">
+                    <i data-lucide="user"></i>
+                    <span>نبذة عني</span>
+                </a></li>
+                <li><a href="#hobbies" class="mobile-nav-link">
+                    <i data-lucide="heart"></i>
+                    <span>الهوايات</span>
+                </a></li>
+                <li><a href="#likes" class="mobile-nav-link">
+                    <i data-lucide="thumbs-up"></i>
+                    <span>المفضلات</span>
+                </a></li>
+                <li><a href="#dislikes" class="mobile-nav-link">
+                    <i data-lucide="thumbs-down"></i>
+                    <span>المكروهات</span>
+                </a></li>
+                <li><a href="#phobias" class="mobile-nav-link">
+                    <i data-lucide="alert-triangle"></i>
+                    <span>الفوبيا</span>
+                </a></li>
+                <li><a href="#food" class="mobile-nav-link">
+                    <i data-lucide="utensils"></i>
+                    <span>الطعام المفضل</span>
+                </a></li>
+                <li><a href="#connect" class="mobile-nav-link">
+                    <i data-lucide="link"></i>
+                    <span>تواصل معي</span>
+                </a></li>
+            </ul>
+        </div>
+    </nav>
+    
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-content">
+            <div class="hero-image-container">
+                <div class="hero-image-wrapper">
+                    <img src="https://scontent.fnkc1-1.fna.fbcdn.net/v/t39.30808-1/634405600_122105683491252998_5756182085903984321_n.jpg?stp=c0.135.1080.1080a_dst-jpg_s200x200_tt6&_nc_cat=105&ccb=1-7&_nc_sid=1d2534&_nc_eui2=AeGZzYvoF5VKtGePED-s2yN-PwrWeKkmPSI_CtZ4qSY9Im5iaBDUaMZYGnhLjabOtJVlGLPhB87OXucRBh4RI9xz&_nc_ohc=fy0_c1aWyBgQ7kNvwFZa5Mj&_nc_oc=AdkZnpF_SDAM8-bikBuEbqI90FngyTrEADSRjVaegIuhnvpbnqDp7a4T8d3Bt9XfEHA&_nc_zt=24&_nc_ht=scontent.fnkc1-1.fna&_nc_gid=psBfZDzFmW3EBXwxDk1NRw&oh=00_Afs3kEyhD2yTqzDQi1ENCZiM0Z0D-5sri-Sc_Zvry_LU-g&oe=6995B595" alt="صورة غامضة" class="hero-image">
+                    <div class="image-glow"></div>
+                    <div class="image-shadow"></div>
+                </div>
+            </div>
+            <div class="hero-text">
+                <h1 class="hero-title">
+                    <span class="title-line">شخصية غامضة</span>
+                </h1>
+                <p class="hero-subtitle">بين الظل والنور، أكتب قصتي بصمت...</p>
+            </div>
+        </div>
+        
+            <span class="scroll-text">اسحب للأسفل</span>
+        </div>
+    </section>
+    
+    <!-- About Section -->
+    <section class="section about" id="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">01</span>
+                <h2 class="section-title">نبذة عني</h2>
+                <div class="title-underline"></div>
+            </div>
+            <div class="about-content">
+                <div class="about-card glass-card">
+                    <div class="about-text">
+                        <p class="about-paragraph">
+                            إنسان عادي يعيش بين الأحلام والواقع. أحب أن أراقب الحياة من بعيد، 
+                            أتأمل في التفاصيل الصغيرة، وأجد جمالاً في الغموض. 
+                            لا أحب أن أُعرّف بنفسي بالكلمات، بل بما أخلقه وما أتركه ورائي.
+                        </p>
+                        <p class="about-paragraph">
+                            كل يوم هو فرصة جديدة لاكتشاف شيء مختلف، 
+                            ولمعرفة أن الغموض ليس نقصاً، بل هو جمال الحياة.
+                        </p>
+                    </div>
+                    <div class="about-decoration">
+                        <div class="floating-shape shape-1"></div>
+                        <div class="floating-shape shape-2"></div>
+                        <div class="floating-shape shape-3"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Hobbies Section -->
+    <section class="section hobbies" id="hobbies">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">02</span>
+                <h2 class="section-title">هواياتي</h2>
+                <div class="title-underline"></div>
+            </div>
+            <div class="hobbies-grid">
+                <div class="hobby-card glass-card" data-hobby="reading">
+                    <div class="hobby-icon">
+                        <i data-lucide="book-open"></i>
+                    </div>
+                    <h3 class="hobby-title">قراءة الروايات</h3>
+                    <div class="hobby-description">
+                        <p>أجد متعة في الغوص في عوالم مختلفة من خلال الكلمات. كل رواية هي رحلة جديدة إلى عالم آخر.</p>
+                    </div>
+                    <div class="hobby-glow"></div>
+                </div>
+                
+                <div class="hobby-card glass-card" data-hobby="gaming">
+                    <div class="hobby-icon">
+                        <i data-lucide="gamepad-2"></i>
+                    </div>
+                    <h3 class="hobby-title">لعب الألعاب</h3>
+                    <div class="hobby-description">
+                        <p>عوالم افتراضية مليئة بالمغامرات والتحديات. المكان الوحيد حيث يمكن أن أكون بطلاً.</p>
+                    </div>
+                    <div class="hobby-glow"></div>
+                </div>
+                
+                <div class="hobby-card glass-card" data-hobby="coding">
+                    <div class="hobby-icon">
+                        <i data-lucide="code-2"></i>
+                    </div>
+                    <h3 class="hobby-title">برمجة المواقع</h3>
+                    <div class="hobby-description">
+                        <p>أحب تحويل الأفكار إلى واقع رقمي. الكود هو لغتي للتعبير عن الإبداع.</p>
+                    </div>
+                    <div class="hobby-glow"></div>
+                </div>
+                
+                <div class="hobby-card glass-card" data-hobby="calisthenics">
+                    <div class="hobby-icon">
+                        <i data-lucide="dumbbell"></i>
+                    </div>
+                    <h3 class="hobby-title">رياضة الكالستنكس</h3>
+                    <div class="hobby-description">
+                        <p>قوة الجسم والتحكم فيه. لا أحتاج لصالة رياضية، جسدي هو معداتي.</p>
+                    </div>
+                    <div class="hobby-glow"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Likes Section -->
+    <section class="section likes" id="likes">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">03</span>
+                <h2 class="section-title">أحب...</h2>
+                <div class="title-underline"></div>
+            </div>
+            <div class="likes-grid">
+                <div class="like-card glass-card">
+                    <div class="like-icon">
+                        <i data-lucide="moon"></i>
+                    </div>
+                    <span class="like-text">الليل والهدوء</span>
+                    <div class="like-glow"></div>
+                </div>
+                
+                <div class="like-card glass-card">
+                    <div class="like-icon">
+                        <i data-lucide="cloud-rain"></i>
+                    </div>
+                    <span class="like-text">المطر</span>
+                    <div class="like-glow"></div>
+                </div>
+                
+                <div class="like-card glass-card">
+                    <div class="like-icon">
+                        <i data-lucide="coffee"></i>
+                    </div>
+                    <span class="like-text">القهوة</span>
+                    <div class="like-glow"></div>
+                </div>
+                
+                <div class="like-card glass-card">
+                    <div class="like-icon">
+                        <i data-lucide="music"></i>
+                    </div>
+                    <span class="like-text">الموسيقى الهادئة</span>
+                    <div class="like-glow"></div>
+                </div>
+                
+                <div class="like-card glass-card">
+                    <div class="like-icon">
+                        <i data-lucide="plane"></i>
+                    </div>
+                    <span class="like-text">السفر</span>
+                    <div class="like-glow"></div>
+                </div>
+                
+                <div class="like-card glass-card">
+                    <div class="like-icon">
+                        <i data-lucide="camera"></i>
+                    </div>
+                    <span class="like-text">التصوير</span>
+                    <div class="like-glow"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Dislikes Section -->
+    <section class="section dislikes" id="dislikes">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">04</span>
+                <h2 class="section-title">لا أحب...</h2>
+                <div class="title-underline"></div>
+            </div>
+            <div class="dislikes-grid">
+                <div class="dislike-card glass-card">
+                    <div class="dislike-icon">
+                        <i data-lucide="volume-2"></i>
+                    </div>
+                    <span class="dislike-text">الضوضاء</span>
+                    <div class="dislike-glow"></div>
+                </div>
+                
+                <div class="dislike-card glass-card">
+                    <div class="dislike-icon">
+                        <i data-lucide="users"></i>
+                    </div>
+                    <span class="dislike-text">الازدحام</span>
+                    <div class="dislike-glow"></div>
+                </div>
+                
+                <div class="dislike-card glass-card">
+                    <div class="dislike-icon">
+                        <i data-lucide="sun"></i>
+                    </div>
+                    <span class="dislike-text">الحرارة الشديدة</span>
+                    <div class="dislike-glow"></div>
+                </div>
+                
+                <div class="dislike-card glass-card">
+                    <div class="dislike-icon">
+                        <i data-lucide="flame"></i>
+                    </div>
+                    <span class="dislike-text">الأكلات الحارة</span>
+                    <div class="dislike-glow"></div>
+                </div>
+                
+                <div class="dislike-card glass-card">
+                    <div class="dislike-icon">
+                        <i data-lucide="alarm-clock"></i>
+                    </div>
+                    <span class="dislike-text">الاستيقاظ مبكراً</span>
+                    <div class="dislike-glow"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Phobias Section -->
+    <section class="section phobias" id="phobias">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">05</span>
+                <h2 class="section-title">ما أخاف منه</h2>
+                <div class="title-underline"></div>
+            </div>
+            <div class="phobias-grid">
+                <div class="phobia-card">
+                    <div class="phobia-icon">
+                        <i data-lucide="mountain"></i>
+                    </div>
+                    <h3 class="phobia-title">الخوف من المرتفعات</h3>
+                    <p class="phobia-description">النظر للأسفل من مكان مرتفع يجعل قلبي يدق بشدة</p>
+                    <div class="phobia-pulse"></div>
+                </div>
+                
+                <div class="phobia-card">
+                    <div class="phobia-icon">
+                        <i data-lucide="box"></i>
+                    </div>
+                    <h3 class="phobia-title">الخوف من الأماكن المغلقة</h3>
+                    <p class="phobia-description">الشعور بالحبس في مكان ضيق يسبب لي قلقاً شديداً</p>
+                    <div class="phobia-pulse"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Favorite Food Section -->
+    <section class="section food" id="food">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">06</span>
+                <h2 class="section-title">أطعمتي المفضلة</h2>
+                <div class="title-underline"></div>
+            </div>
+            <div class="food-grid">
+                <div class="food-card glass-card">
+                    <div class="food-emoji">🍕</div>
+                    <h3 class="food-name">البيتزا</h3>
+                    <p class="food-description">الإيطالية اللذيذة بجميع أنواعها</p>
+                    <div class="food-glow"></div>
+                </div>
+                
+                <div class="food-card glass-card">
+                    <div class="food-emoji">🍣</div>
+                    <h3 class="food-name">السوشي</h3>
+                    <p class="food-description">الفن الياباني الأنيق</p>
+                    <div class="food-glow"></div>
+                </div>
+                
+                <div class="food-card glass-card">
+                    <div class="food-emoji">🍫</div>
+                    <h3 class="food-name">الشوكولاتة الداكنة</h3>
+                    <p class="food-description">الحلوى المفضلة في كل وقت</p>
+                    <div class="food-glow"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Connect Section -->
+    <section class="section connect" id="connect">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">07</span>
+                <h2 class="section-title">تواصل معي</h2>
+                <div class="title-underline"></div>
+            </div>
+            <div class="connect-content">
+                <p class="connect-text">يمكنك متابعتي على منصات التواصل الاجتماعي</p>
+                <div class="social-links">
+                    <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" class="social-link facebook" data-platform="facebook">
+                        <div class="social-icon">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+                            </svg>
+                        </div>
+                        <span class="social-name">Facebook</span>
+                        <div class="social-glow"></div>
+                    </a>
+                    
+                    <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="social-link instagram" data-platform="instagram">
+                        <div class="social-icon">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                            </svg>
+                        </div>
+                        <span class="social-name">Instagram</span>
+                        <div class="social-glow"></div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p class="footer-text">© 2025 - شخصية غامضة</p>
+        </div>
+    </footer>
+    
+    <!-- Scroll to Top Button -->
+    <button class="scroll-top-btn" id="scrollTopBtn" aria-label="Scroll to top">
+        <i data-lucide="chevron-up"></i>
+    </button>
+    
+    <!-- Scripts -->
+    <script src="main.js"></script>
+    <script src="animations.js"></script>
+    <script src="interactions.js"></script>
+</body>
+</html>
